@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yayasan Trengganis Indonesia Raya</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" href="img/logo.jpeg" type="img/jpeg">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="bg-red-700 text-white p-4 sticky top-0 z-50 shadow-lg">
+  <div class="container mx-auto flex justify-between items-center">
+
+    <h1 class="font-bold text-lg">Trengganis</h1>
+
+    <!-- tombol hamburger (mobile) -->
+    <button id="menu-btn" class="md:hidden">
+      <span class="material-symbols-outlined text-3xl">menu</span>
+    </button>
+
+    <!-- menu desktop -->
+    <div class="hidden md:flex space-x-6">
+      <a href="#about" class="hover:text-gray-200">About</a>
+      <a href="#visi" class="hover:text-gray-200">Visi</a>
+      <a href="#kegiatan" class="hover:text-gray-200">Kegiatan</a>
+      <a href="#rencana" class="hover:text-gray-200">Rencana</a>
+      <a href="#portfolio" class="hover:text-gray-200">Portfolio</a>
+    </div>
+
+  </div>
+
+  <!-- menu mobile -->
+  <div id="menu" class="hidden md:hidden flex flex-col gap-4 mt-4 px-4">
+    <a href="#about">About</a>
+    <a href="#visi">Visi</a>
+    <a href="#kegiatan">Kegiatan</a>
+    <a href="#rencana">Rencana</a>
+    <a href="#portfolio">Portfolio</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="bg-red-600 text-white py-20 text-center">
+  <h1 class="text-4xl font-bold mb-4">Yayasan Trengganis Indonesia Raya</h1>
+  <p class="max-w-2xl mx-auto">
+   Puji syukur kami panjatkan ke hadirat Tuhan Yang Maha Esa
+karena atas rahmat dan karunia-Nya,
+Yayasan Trengganis Indonesia Raya dapat terus berperan aktif
+dalam bidang pendidikan, pelatihan,
+dan pengembangan sumber daya manusia di Indonesia.
+Company Profile ini kami susun sebagai bentuk transparansi
+dan dokumentasi kegiatan yang telah
+dilaksanakan sepanjang periode November 2024 hingga
+September 2025, serta untuk
+memperkenalkan arah dan rencana strategis yayasan ke
+depan.
+
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="relative py-20">
+
+  <!-- BACKGROUND IMAGE -->
+  <div class="absolute inset-0">
+    <img src="img/aboutbg.jpg" class="w-full h-full object-cover" alt="">
+    <div class="absolute inset-0 bg-black/60"></div> <!-- overlay gelap -->
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative container mx-auto px-6 text-center text-white">
+    <h2 class="text-3xl font-bold mb-6">About Company</h2>
+
+    <p class="max-w-3xl mx-auto leading-relaxed">
+      Yayasan Trengganis Indonesia Raya merupakan lembaga
+      sosial dan pendidikan yang berfokus pada
+      peningkatan kompetensi, profesionalisme, serta
+      pemberdayaan masyarakat dan lembaga pendidikan
+      melalui kegiatan pelatihan, pendampingan, dan
+      pengembangan kurikulum berbasis kebutuhan dunia
+      kerja.
+      <br><br>
+      Didirikan dengan semangat untuk membangun generasi
+      unggul, Yayasan Trengganis Indonesia Raya
+      terus berinovasi dalam menghubungkan dunia pendidikan
+      dengan dunia industri, serta mendukung
+      program pemerintah dalam peningkatan kompetensi SDM.
+    </p>
+  </div>
+
+</section>
+
+<!-- VISI MISI -->
+<section id="visi" class="bg-red-50 py-16 px-6">
+  <div class="container mx-auto grid md:grid-cols-2 gap-10">
+
+    <div class="border-l-4 border-red-600 pl-4">
+      <h2 class="text-2xl font-bold mb-4 text-red-700">Visi</h2>
+      <p>
+        Menjadi yayasan pendidikan dan sosial yang unggul,
+profesional, dan berdaya saing dalam mencetak
+sumber daya manusia berkualitas di era digital.
+      </p>
+    </div>
+
+    <div class="border-l-4 border-red-600 pl-4">
+      <h2 class="text-2xl font-bold mb-4 text-red-700">Misi</h2>
+      <ul class="list-disc pl-5 space-y-2">
+        <li> Menyelenggarakan kegiatan pelatihan dan sertifikasi
+        berbasis kompetensi.
+        </li>
+        <li>Mengembangkan kurikulum pendidikan yang
+        relevan dengan kebutuhan dunia industri.</li>
+        <li>Meningkatkan kerja sama dengan lembaga
+        pendidikan, pemerintah, dan swasta.
+        </li>
+        <li>Mengembangkan sistem digital dan platform
+        pembelajaran modern</li>
+        <li>Mendorong pemberdayaan masyarakat melalui
+        kegiatan sosial dan pendidikan.</li>
+        </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- KEGIATAN -->
+<section id="kegiatan" class="py-16 container mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10 text-red-700">Kegiatan & Pencapaian</h2>
+
+  <div class="grid md:grid-cols-6 gap-6">
+
+    <!-- KURIKULUM -->
+    <div class="md:col-span-2 bg-white rounded shadow border-t-4 border-red-600 overflow-hidden hover:scale-105 transition">
+      <img src="img/kurikulum.jpg" class="w-full h-40 object-cover" alt="">
+      <div class="p-6">
+        <h3 class="font-bold mb-2">Kurikulum</h3>
+        <p>
+          Menyusun dan mengembangkan
+          kurikulum berbasis kompetensi
+          sesuai standar
+          industri. Bekerja sama dengan beberapa
+          SMK mitra di wilayah Bogor dan
+          sekitarnya.
+        </p>
+      </div>
+    </div>
+
+    <!-- PELATIHAN -->
+    <div class="md:col-span-2 bg-white rounded shadow border-t-4 border-red-600 overflow-hidden hover:scale-105 transition">
+      <img src="img/pelatihan.jpg" class="w-full h-40 object-cover" alt="">
+      <div class="p-6">
+        <h3 class="font-bold mb-2">Pelatihan</h3>
+        <p>
+          Menyelenggarakan pelatihan berbasis
+          kompetensi dalam bidang teknologi
+          informasi,
+          permesinan, dan digital marketing.
+          Meningkatkan kemampuan guru
+          dalam penyusunan perangkat ajar
+          digital
+        </p>
+      </div>
+    </div>
+
+    <!-- EDUKASI -->
+    <div class="md:col-span-2 bg-white rounded shadow border-t-4 border-red-600 overflow-hidden hover:scale-105 transition">
+      <img src="img/edukasi.jpg" class="w-full h-40 object-cover" alt="">
+      <div class="p-6">
+        <h3 class="font-bold mb-2">Edukasi</h3>
+        <p>
+          Menyelenggarakan pelatihan berbasis
+          kompetensi dalam bidang teknologi
+          informasi,
+          permesinan, dan digital marketing.
+          Meningkatkan kemampuan guru
+          dalam penyusunan perangkat ajar
+          digital
+        </p>
+      </div>
+    </div>
+
+    <!-- TEFA -->
+    <div class="md:col-start-2 md:col-span-2 bg-white rounded shadow border-t-4 border-red-600 overflow-hidden hover:scale-105 transition">
+      <img src="img/tefa.jpg" class="w-full h-40 object-cover" alt="">
+      <div class="p-6">
+        <h3 class="font-bold mb-2">TEFA</h3>
+        <p>
+          Mendampingi sekolah-sekolah dalam
+          implementasi TEFA pada jurusan TKR,
+          Multimedia, Akuntansi, dan Tata Busana.  
+          Menyusun standar operasional (SOP)
+          kegiatan praktik industri dan
+          kewirausahaan
+          sekolah
+        </p>
+      </div>
+    </div>
+
+    <!-- KOLABORASI -->
+    <div class="md:col-start-4 md:col-span-2 bg-white rounded shadow border-t-4 border-red-600 overflow-hidden hover:scale-105 transition">
+      <img src="img/kolaborasi.jpg" class="w-full h-40 object-cover" alt="">
+      <div class="p-6">
+        <h3 class="font-bold mb-2">Kolaborasi</h3>
+        <p>
+          Menyelenggarakan pelatihan berbasis
+          kompetensi dalam bidang teknologi
+          informasi,
+          permesinan, dan digital marketing.
+          Meningkatkan kemampuan guru
+          dalam penyusunan perangkat ajar
+          digital
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RENCANA -->
+<section id="rencana" class="bg-red-100 py-16 px-6">
+  <div class="container mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-10 text-red-700">Rencana 2026</h2>
+
+    <div class="grid md:grid-cols-6 gap-6">
+
+      <!-- 1 -->
+      <div class="md:col-span-2 bg-white rounded shadow border border-red-500 overflow-hidden">
+        <img src="img/website.jpg" class="w-full h-40 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-bold mb-2">Website Resmi Yayasan</h3>
+          <p class="text-sm leading-relaxed">
+            Mengembangkan website resmi yayasan sebagai media informasi,
+            publikasi kegiatan, serta sarana komunikasi dengan masyarakat.
+            Website ini juga akan digunakan untuk menampilkan profil,
+            program kerja, serta dokumentasi kegiatan yayasan secara lengkap.
+          </p>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="md:col-span-2 bg-white rounded shadow border border-red-500 overflow-hidden">
+        <img src="img/alumni.jpg" class="w-full h-40 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-bold mb-2">Database Alumni</h3>
+          <p class="text-sm leading-relaxed">
+            Membangun sistem database alumni yang terintegrasi untuk memantau
+            perkembangan lulusan, mempermudah komunikasi, serta mendukung
+            jaringan kerja antara alumni dengan dunia industri dan pendidikan.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="md:col-span-2 bg-white rounded shadow border border-red-500 overflow-hidden">
+        <img src="img/industri.jpg" class="w-full h-40 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-bold mb-2">Kemitraan Industri</h3>
+          <p class="text-sm leading-relaxed">
+            Menjalin kerja sama dengan berbagai perusahaan dan industri guna
+            meningkatkan kualitas pelatihan, membuka peluang magang, serta
+            memperluas kesempatan kerja bagi peserta didik dan alumni.
+          </p>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="md:col-start-2 md:col-span-2 bg-white rounded shadow border border-red-500 overflow-hidden">
+        <img src="img/rks.jpeg" class="w-full h-40 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-bold mb-2">Digitalisasi Sistem</h3>
+          <p class="text-sm leading-relaxed">
+            Mengembangkan sistem digital untuk mendukung manajemen yayasan,
+            mulai dari administrasi, pembelajaran, hingga pelaporan kegiatan
+            agar lebih efisien, transparan, dan mudah diakses.
+          </p>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="md:col-start-4 md:col-span-2 bg-white rounded shadow border border-red-500 overflow-hidden">
+        <img src="img/pelatihan.jpeg" class="w-full h-40 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-bold mb-2">Pengembangan SDM</h3>
+          <p class="text-sm leading-relaxed">
+            Meningkatkan kualitas sumber daya manusia melalui pelatihan,
+            workshop, serta sertifikasi kompetensi agar tenaga pengajar
+            dan peserta didik mampu bersaing di era digital.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="py-16 container mx-auto px-6">
+  <h2 class="text-3xl font-bold text-center mb-10 text-red-700">Portfolio</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <!-- CARD 1 -->
+    <div class="bg-white rounded shadow overflow-hidden border border-red-500 hover:shadow-xl transition">
+      <img src="img/digital.jpg" class="w-full h-48 object-cover" alt="Workshop RKS">
+      <div class="p-4">
+        <h3 class="font-bold text-lg">Workshop RKS</h3>
+        <p class="text-sm text-gray-600">Januari 2025</p>
+        <p class="mt-2 text-sm leading-relaxed">
+          Kegiatan pelatihan penyusunan Rencana Kegiatan Sekolah (RKS)
+          berbasis dana BOS yang bertujuan untuk meningkatkan kemampuan
+          manajemen sekolah dalam perencanaan program kerja yang efektif
+          dan sesuai dengan kebutuhan pendidikan.
+        </p>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="bg-white rounded shadow overflow-hidden border border-red-500 hover:shadow-xl transition">
+      <img src="img/sertifikasi.jpeg" class="w-full h-48 object-cover" alt="Sertifikasi">
+      <div class="p-4">
+        <h3 class="font-bold text-lg">Sertifikasi Profesi</h3>
+        <p class="text-sm text-gray-600">Februari 2025</p>
+        <p class="mt-2 text-sm leading-relaxed">
+          Program sertifikasi profesi yang dilaksanakan bekerja sama
+          dengan industri guna meningkatkan kompetensi peserta didik
+          agar memiliki standar keahlian yang diakui secara profesional.
+        </p>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="bg-white rounded shadow overflow-hidden border border-red-500 hover:shadow-xl transition">
+      <img src="img/seminar.jpeg" class="w-full h-48 object-cover" alt="Pelatihan">
+      <div class="p-4">
+        <h3 class="font-bold text-lg">Pelatihan Digital</h3>
+        <p class="text-sm text-gray-600">Maret 2025</p>
+        <p class="mt-2 text-sm leading-relaxed">
+          Pelatihan literasi digital bagi masyarakat dan tenaga pengajar
+          untuk meningkatkan pemahaman teknologi, penggunaan media digital,
+          serta kemampuan adaptasi di era transformasi digital.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-red-700 text-white py-4 mt-10">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- BAGIAN ATAS -->
+    <div class="flex flex-col md:flex-row md:justify-between items-start gap-6">
+
+      <!-- KIRI: WHATSAPP -->
+<div>
+  <p class="font-semibold mb-2">WhatsApp</p>
+
+  <!-- ICON WA -->
+  <div class="flex items-center gap-2 mb-2">
+    <img src="img/wa.png" class="w-5 h-5" alt="">
+    <span class="text-sm font-medium">Hubungi via WhatsApp:</span>
+  </div>
+
+  <!-- LIST NOMOR -->
+  <div class="flex flex-col gap-1 text-sm ml-7">
+
+    <a href="https://wa.me/62895333269770" target="_blank" class="hover:underline">
+       +62 895-3332-69770 (R. Joko Sarjanoko)
+    </a>
+
+    <a href="https://wa.me/6285717027063" target="_blank" class="hover:underline">
+      +62 857-1702-7063 (Deviana Pradhita)
+    </a>
+
+    <a href="https://wa.me/62895391436626" target="_blank" class="hover:underline">
+       +62 895-3914-36626 (Raihannah Khalishah)
+    </a>
+
+  </div>
+</div>
+
+      <!-- KANAN: IG + EMAIL -->
+      <div>
+        <p class="font-semibold mb-2">Kontak Lain</p>
+
+        <div class="flex flex-col gap-2">
+          <a href="https://instagram.com/yayasantrengganis_ir" target="_blank" class="flex items-center gap-2 hover:opacity-80 text-sm">
+            <img src="img/ig.png" class="w-4 h-4" alt="">
+            Instagram Kami
+          </a>
+
+          <a href="mailto:lpktrengganis@gmail.com" class="flex items-center gap-2 hover:opacity-80 text-sm">
+        📧 lpktrengganis@gmail.com
+        </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BAGIAN BAWAH -->
+    <div class="text-center text-sm mt-4 border-t border-red-400 pt-2">
+      © 2025 Yayasan Trengganis Indonesia Raya | Bogor
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("menu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>
